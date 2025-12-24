@@ -1,0 +1,15 @@
+C:\Users\Hp\Desktop\webproje\web.application\bin\Debug\net8.0\web.Application.deps.json
+C:\Users\Hp\Desktop\webproje\web.application\bin\Debug\net8.0\web.Application.dll
+C:\Users\Hp\Desktop\webproje\web.application\bin\Debug\net8.0\web.Application.pdb
+C:\Users\Hp\Desktop\webproje\web.application\bin\Debug\net8.0\web.Domain.dll
+C:\Users\Hp\Desktop\webproje\web.application\bin\Debug\net8.0\web.Domain.pdb
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.csproj.AssemblyReference.cache
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.AssemblyInfo.cs
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Appl.16C6AC4C.Up2Date
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.dll
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\refint\web.Application.dll
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\web.Application.pdb
+C:\Users\Hp\Desktop\webproje\web.application\obj\Debug\net8.0\ref\web.Application.dll

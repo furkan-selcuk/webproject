@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "web.Application/1.0.0": {
+        "dependencies": {
+          "web.Domain": "1.0.0"
+        },
+        "runtime": {
+          "web.Application.dll": {}
+        }
+      },
+      "web.Domain/1.0.0": {
+        "runtime": {
+          "web.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "web.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "web.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
